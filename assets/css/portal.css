@@ -100,3 +100,29 @@ mark{background:#ffe58a;padding:0 1px}
 }
 @media (max-width:600px){.g2,.g3,.g4{grid-template-columns:1fr}.search{display:none}}
 @media print{.top,.side,.tabs,.foot,.btn{display:none!important}.layout{display:block}main{padding:0}.sec{break-inside:avoid}}
+/* ---- sheet index & sheet view ---- */
+.srcbox{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin:0 0 18px;overflow:hidden}
+.srchead{display:flex;gap:12px;align-items:center;padding:12px 16px;background:#fbf4f4;border-bottom:1px solid var(--line)}
+.srchead b{display:block}.srchead small{color:var(--muted);font-size:.78rem}
+.srcno{display:grid;place-items:center;width:34px;height:34px;border-radius:8px;background:var(--brand);color:#fff;font-weight:800}
+table.idx{font-size:.84rem;table-layout:fixed;min-width:820px}table.idx td,table.idx th{border-left:0;border-right:0}
+table.idx tbody tr{cursor:pointer}table.idx tbody tr:hover td{background:#fdf6f6}
+.muted{color:var(--muted)}
+.sheethead{display:flex;flex-direction:column;gap:4px}
+.sheetno{font:700 .78rem Consolas,monospace;color:var(--brand);letter-spacing:.04em}
+.pn{display:flex;justify-content:space-between;gap:10px;font-size:.84rem;margin:4px 0}
+.pn a{background:#fff;border:1px solid var(--line);border-radius:20px;padding:4px 12px}
+.use{display:grid;grid-template-columns:repeat(2,1fr);gap:10px 18px}
+.use small{display:block;font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--accent)}
+.use>div>div{font-size:.9rem}
+ol.hidx{columns:2;column-gap:28px;margin:6px 0 0;padding-left:22px;font-size:.86rem}
+ol.hidx li{break-inside:avoid;margin:2px 0}ol.hidx li.l1{font-weight:700}ol.hidx li.l3{margin-left:12px}
+ol.hidx .pg{font-size:.7rem;color:var(--muted)}
+.doc{margin-top:8px}
+.pgmark{display:flex;align-items:center;gap:10px;margin:22px 0 10px;color:var(--muted);font-size:.72rem;text-transform:uppercase;letter-spacing:.08em}
+.pgmark:after,.pgmark:before{content:"";flex:1;border-top:1px dashed #d6dbe2}
+.ch{color:var(--brand);margin:18px 0 6px}.ch2{font-size:1.25rem}.ch3{font-size:1.08rem}.ch4{font-size:.98rem;color:#2d3743}
+.cp{margin:6px 0;white-space:normal}.cp.li{padding-left:4px}
+table.ct{font-size:.84rem}table.ct th{background:#f6eded}table.ct td,table.ct th{white-space:normal;min-width:40px}
+@media (max-width:960px){.use{grid-template-columns:1fr}ol.hidx{columns:1}}
+@media print{.pn,.about .note{display:none}}
